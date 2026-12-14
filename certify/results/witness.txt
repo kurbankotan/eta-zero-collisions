@@ -1,0 +1,12 @@
+A= 1 B=23 N= 23  no witness up to 4000 (multiplicative at good primes)
+A= 2 B=22 N= 44  no witness up to 4000 (multiplicative at good primes)
+A= 3 B=21 N= 63  no witness up to 4000 (multiplicative at good primes)
+A= 4 B=20 N= 80  no witness up to 4000 (multiplicative at good primes)
+A= 5 B=19 N= 95  witness p=2, n=3: c(6)=-1 but c(p)c(n)=0*0=0
+A= 6 B=18 N=108  no witness up to 4000 (multiplicative at good primes)
+A= 7 B=17 N=119  witness p=3, n=5: c(15)=-1 but c(p)c(n)=0*0=0
+A= 8 B=16 N=128  no witness up to 4000 (multiplicative at good primes)
+A= 9 B=15 N=135  witness p=2, n=5: c(10)=-1 but c(p)c(n)=0*0=0
+A=10 B=14 N=140  witness p=3, n=5: c(15)=-1 but c(p)c(n)=0*0=0
+A=11 B=13 N=143  witness p=3, n=4: c(12)=-1 but c(p)c(n)=0*0=0
+A=12 B=12 N=144  no witness up to 4000 (multiplicative at good primes)

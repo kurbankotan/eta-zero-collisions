@@ -1,21 +1,16 @@
 # eta-zero-collisions
 
-Companion repository for a manuscript by Kurban Kotan (under review) on zero collisions in a family of Fourier transforms built from the Dedekind eta function. This page only explains how to rerun the computations. The mathematics, the statements that are proved and their limits are in the manuscript.
-
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kurbankotan/eta-zero-collisions/blob/main/eta_edge_zeros_reproduce.ipynb)
+Companion repository for a manuscript by Kurban Kotan (under review) on zeros of a one-parameter family of Fourier transforms built from the Dedekind eta function. This page only explains how to rerun the computations. The mathematics, the statements that are proved and their limits are in the manuscript.
 
 ## Run it
 
-**Google Colab.** Click the badge, then choose *Runtime → Run all*. A CPU session is enough and the run takes one to two minutes. When it ends, the browser downloads `eta_edge_zeros_results.zip`.
+**Certificates of the current manuscript** (folder `certify`):
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kurbankotan/eta-zero-collisions/blob/main/certify/certify_reproduce.ipynb)
+Choose *Runtime → Run all*. Parts 1, 2 and 4 take about 15 minutes on a CPU session; part 3 recomputes the excursions listed in `EXCURSIONS` (F alone takes about 5 minutes, all seven 1.5 to 2 hours). At the end the browser downloads `eta_certify_results.zip`. In a terminal, `bash certify/run_all.sh` runs everything.
 
-**Terminal** (Python 3.11 or newer):
-
-```sh
-python -m venv .venv
-. .venv/bin/activate              # Windows PowerShell: .\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt jupyter
-jupyter nbconvert --to notebook --execute eta_edge_zeros_reproduce.ipynb --output executed.ipynb
-```
+**First certificates and the zero map** (earlier notebook):
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kurbankotan/eta-zero-collisions/blob/main/eta_edge_zeros_reproduce.ipynb)
+A CPU session is enough; the run takes one to two minutes and downloads `eta_edge_zeros_results.zip`.
 
 **Older mpmath script and its checker:**
 
@@ -25,14 +20,13 @@ python replay_certificates.py --output replay.json
 python check_certificate.py replay.json --compare data/sonuclar.json
 ```
 
-Adding `--include-prime-scan` to the second command also runs an optional prime experiment.
-
 ## What is where
 
 | Path | What it is |
 | --- | --- |
-| `eta_edge_zeros_reproduce.ipynb` | Main notebook (python-flint, Arb). Writes `results.json`, `versions.json`, `run_log.txt`, two PNG figures and the zip file. |
-| `results/colab/`, `results/dev/` | Output of the main notebook from two machines |
+| `certify/` | Scripts, stored outputs and notebook for the certificates of the current manuscript (see `certify/README.md`) |
+| `eta_edge_zeros_reproduce.ipynb` | Earlier notebook (python-flint, Arb): first certificates, finite checks, float64 zero map |
+| `results/colab/`, `results/dev/` | Output of the earlier notebook from two machines |
 | `results/archived_replay/` | Output of `replay_certificates.py` |
 | `figures/` | PNG figures |
 | `replay_certificates.py` | Older mpmath script |
@@ -41,7 +35,7 @@ Adding `--include-prime-scan` to the second command also runs an optional prime 
 | `Kubik_L_arastirmasi.ipynb` | Original notebook (Turkish) |
 | `requirements.txt`, `CITATION.cff`, `LICENSE` | Dependencies, citation metadata, MIT License |
 
-Package versions of every stored run are listed in its `versions.json`.
+Package versions of every stored run are listed in its `versions.json` or log.
 
 ## Notes
 
